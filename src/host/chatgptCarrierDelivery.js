@@ -14,6 +14,8 @@ export async function qualifyChatgptCarrierDelivery(manufactureReceipt = {}, att
   const delivered = String(attachmentPath || '');
   const deny = (reason) => Object.freeze({ status: 'blocked', reason, expectedFilename, attachmentFilename: path.basename(delivered) });
   if (manufactureReceipt?.status !== 'ready' || manufactureReceipt?.verification?.packageInspection !== 'valid' || manufactureReceipt?.verification?.roundtrip !== 'passed') return deny('manufacture-not-qualified');
+  // A newer Core receipt with an explicit negative host-surface decision is authoritative over file-byte equality. Preserve legacy verification for receipts that predate this field.
+  if (manufactureReceipt?.transport && (manufactureReceipt.transport?.delivery?.state !== 'qualified-awaiting-host-surface' || manufactureReceipt.transport.delivery?.exactPackageBytesQualified !== true)) return deny('core-delivery-not-qualified');
   if (!expectedFilename || !canonicalPath || expectedFilename !== projected || path.basename(canonicalPath) !== expectedFilename) return deny('core-projected-filename-unresolved');
   if (path.basename(delivered) !== expectedFilename) return deny('attachment-basename-differs-from-core-projection');
   let source;
