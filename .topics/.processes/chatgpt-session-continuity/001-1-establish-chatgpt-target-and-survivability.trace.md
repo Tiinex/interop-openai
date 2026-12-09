@@ -105,8 +105,8 @@ Host selection changes environment adaptation only; it does not create work tran
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-chatgpt-session-continuity-and-source-discipline-process.trace.md](001-chatgpt-session-continuity-and-source-discipline-process.trace.md)
-  - Value: LyLJfzjOwuSGaMwd8havqerquSgn5MBn4DaWpcKwMY0
+  - Value: FC7oVJvAQUY4A2KhOnCJ77ReP88O-gH_mdME7rYOhMY
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:F3cPfhPtgGsK8IyFBDJjIzzXXZbG0ttQTZsDLo219K0
+  - Value:7_xZCxQeQC2Q_t7wC02eTFdPdSsvoF7AFVtvUY5UN3E

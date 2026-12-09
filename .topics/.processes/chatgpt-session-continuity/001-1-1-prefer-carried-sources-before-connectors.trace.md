@@ -105,8 +105,8 @@ A fresher live source must not silently replace exact carried bytes selected by 
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-1-establish-chatgpt-target-and-survivability.trace.md](001-1-establish-chatgpt-target-and-survivability.trace.md)
-  - Value: F3cPfhPtgGsK8IyFBDJjIzzXXZbG0ttQTZsDLo219K0
+  - Value: 7_xZCxQeQC2Q_t7wC02eTFdPdSsvoF7AFVtvUY5UN3E
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:Q9dTm38NJmLNcJAxVN-s9dN1AOKvoFE1p3QIr5H7MMU
+  - Value:kjeLsJaHFHipljEUWCg--Upbm0SADRN6ieMgmhxpaX8

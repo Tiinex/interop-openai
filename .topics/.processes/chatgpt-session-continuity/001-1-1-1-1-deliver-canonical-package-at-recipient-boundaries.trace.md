@@ -106,8 +106,8 @@ ChatGPT UI affordances do not weaken Tiinex transfer semantics or create deliver
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-1-1-1-branch-before-limit-without-replacing-recovery.trace.md](001-1-1-1-branch-before-limit-without-replacing-recovery.trace.md)
-  - Value: Z5YmNbBWqvkrpyHLGrNEUGII2WOw3n-zCAn2IntgnFU
+  - Value: DsH85nyUkJonxMYvTonF28N8h3byX_LFhGIYjX0segk
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:_eSby_K5iJQ3cdnVLAk7y7xpyifO2V-rnYyPJNBr5nM
+  - Value:076R8RG9sN0J736t4Q1Pt93ldf-wrS8WOejz_aB3rh0

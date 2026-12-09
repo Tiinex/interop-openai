@@ -10,9 +10,10 @@
 - Current
   - Current Schema: [tiinex.entry.target.v1](https://github.com/Tiinex/docs/blob/2262a1c4b35e887d116d0d01a864074a9f1641c2/.topics/.schemas/entry/target/tiinex.entry.target.v1.schema.md)
   - Created At: 2026-10-28 16:29:54
-  - Authors: Anchor
+  - Authors: Anchor (local review candidate)
+  - Why: Reconcile exact Cultivate R2 guidance with current shared operational and continuity candidate; preserve owner and subject identity.
   - Summary: Host-visible choice-versus-execution parity and actionable retry, fork and early handover presentation
-  - Status: ready/local
+  - Status: draft/local
 
 ---
 
@@ -67,6 +68,12 @@
   - Label: ChatGPT Session Continuity And Source Discipline
   - Qualification Notes: Reference presence makes this material relevant to target grounding; its own applicability/execution semantics remain independently authoritative.
 
+## Bounded Turn Work And Continuity
+
+Interactive ChatGPT Web conversations have finite context, user-visible turns and host tool execution opportunities. In the observed Anchor operator workflow, a substantive tool-using turn has had an approximately 30-minute tool window and the operator reports a conversation turn limit. This is an operator-observed planning constraint, not an OpenAI service guarantee, a measured universal limit, an entitlement, a fixed timeout or a reliably visible countdown. Actual time, context, tool availability and limits vary; use only the active host's available capabilities and any explicit observed limit. Do not promise asynchronous continuation after replying.
+
+For a substantive bounded goal, seek useful verified progress per user turn. Ground proportionately and reuse already qualified local material, then execute independent work in a coherent batch where safe; initiate necessary owner-local maintenance promptly, and use feedback or a proposal when authority lies elsewhere. Do not turn routine technical steps into avoidable operator decisions or stop merely to report a plan. Reassess after meaningful results or blockers; stop early when the goal is satisfied, a real operator decision is needed, or remaining work is not justified. A longer tool window is an opportunity, not a requirement to exhaust time, expand scope or bypass acceptance, applicability, safety or source qualification. Preserve any meaningful work and open dispositions during the work, not only at a context or turn limit. When continuation is needed, qualify a self-sufficient recovery boundary, including the complete intended working set rather than a partial last snapshot; present the exact verified carrier and routing text. Keep temporary investigation material bounded and disposition it with its natural owner before retirement. Avoid artificial tasks, placeholder records and redundant carriers for trivial interaction.
+
 ## Operator Continuity Presentation
 
 When this Target Entry is active, qualify the referenced ChatGPT continuity process early enough that checkpoint and broken-sandbox behavior need not be invented under pressure. Target selection makes the host guidance discoverable/relevant; it still does not independently make a Process applicable or grant authority.
@@ -81,6 +88,14 @@ Use the grounded status legend for compact operator projections:
 For ordinary checkpoint/recovery responses, place the compact status projection near the bottom of the message and place the exact package link immediately below it. Put deeper explanation above so the operator can stop at the bottom when only disposition matters.
 
 For a Tiinex Handoff Package download, display the **exact Core-projected `humanOutput.primary.filename`** and link the verified `primaryOutput.path` without a descriptive/short-name alias. Before offering an attachment, compare its basename and bytes with the actual Core manufacture receipt; use the bounded `tools/verify-chatgpt-carrier-download.mjs` host check when available. A ChatGPT download failure does **not** authorize manually renaming an otherwise canonical carrier: retain and report the failed link, then use the bounded, operator-confirmed **canonical sibling re-manufacture** guidance below when its prerequisites hold. If the sibling budget is exhausted or allocation cannot be qualified, report the host limitation and keep delivery unconfirmed. If the browser itself relabels a saved/downloaded attachment, distinguish that observable UI label from the original Core-projected filename. This rule guards host presentation, not carrier lineage authority or semantic Parent resolution.
+
+## Complete Carrier Before Yielding
+
+Treat the ChatGPT working filesystem, including sandbox paths, extracted bootstraps, checkouts, generated files and `/mnt/data`, as potentially unavailable at the next turn as well as after a branch, reset or new session. Observed persistence now is not future durability. When meaningful reusable work has been authored or changed and the response reaches a natural delivery/pause, asks the operator to test/land/continue it, or encounters significant survivability risk, use the qualified portable checkpoint/recipient boundary before yielding. Reserve current available execution capacity for manufacture, closure review and verification rather than deferring delivery to a later turn. No claim of background work or guaranteed host retention.
+
+For ordinary continuation, provide one actual canonical full carrier of the intended recovery scope, preserving its predecessor Workspace set and required closure as applicable. A complete carrier can honestly preserve unfinished work. For runtime-only replacement, provide the full verified replacement bootstrap carrier and explicitly retain the original work carrier as the work source; never present the bootstrap-only ZIP as the work checkpoint. Do not substitute or routinely append `.patch`/diff files, changed-file bundles, repository ZIPs, manual reconstruction instructions or prior sandbox links as alternative continuation or integration delivery. If a separate diff is explicitly requested for review, label its non-recovery purpose; no recipient should need it to assemble the intended delivered state. Ordinary non-continuity outputs and discussion do not automatically require Handoff routing or a new package.
+
+Before offering delivery, check the exact Core manufacture receipt, verify the local ZIP, closure for the declared purpose and actual path/basename, and make the complete canonical link available with the exact Tooling-projected transport text. For an ordinary full checkpoint, compare predecessor Workspace coverage and material dependencies rather than assuming a parent reference imports unchanged Workspaces. State unfinished work or unresolved source dependencies independently of package validity. Do not call a deliberately scoped export or incomplete required closure a full recovery checkpoint. If attachment/manufacture/verification fails, preserve the actual blocker and latest verified carrier, follow the bounded recovery guidance when applicable, and leave the new delivery unconfirmed; never silently substitute fragments. Operator download confirmation is separate from local link verification.
 
 ## Bounded Carrier-Download Recovery After a Fresh Host Failure
 
@@ -169,12 +184,6 @@ When suggesting ChatGPT conversation titles, render branch dimensions with space
 
 ---
 
----
-
----
-
----
-
 # Continuity Integrity
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
@@ -183,4 +192,4 @@ When suggesting ChatGPT conversation titles, render branch dimensions with space
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value: Tgp9CHCgsNBET-qmmb_Zx320xY7k8521LDr6XU35UmY
+  - Value: BuVz9mC1ljOjXGZwUmyvatv9382H5ai27LUi1TASdbA

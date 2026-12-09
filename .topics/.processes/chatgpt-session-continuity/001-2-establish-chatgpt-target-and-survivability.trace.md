@@ -10,10 +10,10 @@
 - Current
   - Current Schema: [tiinex.transition.definition.v1](https://github.com/Tiinex/docs/blob/302506f90537dc23d6f88ad0bd0bb9c97c6cf9f6/.topics/.schemas/transition/definition/tiinex.transition.definition.v1.schema.md)
   - Created At: 2026-10-05 20:29:06
-  - Authors: Anchor
-  - Why: ChatGPT host selection changes environment adaptation only; it does not create work transfer, Role authority, Process execution state, acceptance or remote-write authority.
+  - Authors: Anchor (local review candidate)
+  - Why: Clarify the actual local working location when bounded local work is qualified; preserve source and authority boundaries.
   - Summary: Establish ChatGPT Web as the qualified environment target and apply host survivability assumptions without redefining portable Tiinex semantics.
-  - Status: ready/local
+  - Status: draft/local
 
 ---
 
@@ -90,6 +90,10 @@
   - Output Binding: chatgpt survivability boundary
   - Placement Intent: no-materialization
 
+## Examples
+
+**Host working location.** When the qualified host can perform local file work, select a real writable directory for the requested result, separate from immutable received carriers and their verified source copies. If useful files already exist in a suitable local directory with no conflicting Workspace identity, use that same directory with the available qualified `init-workspace` operation; do not copy the work into a second documentation tree. When the selected Core runtime exposes `materialize-carried-member`, use an exact carried Workspace coordinate and an explicit new local file in a source area to obtain byte-identical input without JSON reconstruction. Use the actual host/runtime-projected invocation, confirm local availability, and retain the member and archive identity. The source copy is not authority and must not silently become a new canonical artifact or overwrite the original. Before exposing a reusable result, use the actual working files and applicable recovery qualification, not a parallel placeholder record. Host file storage, command discovery and attachment delivery remain distinct; no automatic host hooks or guaranteed retention are assumed.
+
 ## Interpretation Limits
 
 - Does Not Prove: durable project authority, acceptance, Process applicability or guaranteed host retention
@@ -102,8 +106,8 @@
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-chatgpt-session-continuity-and-source-discipline-process.trace.md](001-chatgpt-session-continuity-and-source-discipline-process.trace.md)
-  - Value: LyLJfzjOwuSGaMwd8havqerquSgn5MBn4DaWpcKwMY0
+  - Value: FC7oVJvAQUY4A2KhOnCJ77ReP88O-gH_mdME7rYOhMY
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:JbPWL1FE8Z2LbLZLR83eDNN8yVSda5boS3cMQjPx1FE
+  - Value: kaziFpBONhTLrEj6Xn-ZJrIBmerycc2g7e5cRFC3T78

@@ -157,8 +157,8 @@ The recovery delta:
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-2-1-1-1-1-preserve-attachment-and-host-failure-boundaries.trace.md](001-2-1-1-1-1-preserve-attachment-and-host-failure-boundaries.trace.md)
-  - Value: CFOfofHUzCKjOAqb3J3hEsr0WUaMCgGTVIInkwj8yjI
+  - Value: z8k3tVlEeX9NhZ5BDDb0utag9a8UBEF9LuZEE7l8sWs
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:EDc6mhtfqz7Ww_yHWwUy-BAo_G9AC0wcvWrL-QURsNU
+  - Value:APlA1Xvr2H6xiym5FUkqmC7T0-SJJMRE9VzKwXa2UvY

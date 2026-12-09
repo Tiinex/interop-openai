@@ -2,7 +2,7 @@
 
 - Envelope Schema: [tiinex.root.v1](https://github.com/Tiinex/docs/blob/302506f90537dc23d6f88ad0bd0bb9c97c6cf9f6/.topics/.schemas/tiinex.root.v1.schema.md)
 - Parent
-  - Parent Schema: [tiinex.topic.v1](https://github.com/Tiinex/docs/blob/302506f90537dc23d6f88ad0bd0bb9c97c6cf9f6/.topics/.schemas/core/topic/tiinex.topic.v1.schema.md)
+  - Parent Schema: [tiinex.topic.v1](https://github.com/Tiinex/docs/blob/e33bd7ebea209203f8ea41e966ec7b51d1c27f1c/.topics/.schemas/core/topic/tiinex.topic.v1.schema.md)
   - Created At: 2026-10-04 01:18:45
   - Trace: [001-processes.trace.md](../001-processes.trace.md)
   - Origin:
@@ -12,7 +12,7 @@
   - Created At: 2026-10-04 19:50:00
   - Authors: Anchor; Sigma
   - Why: Keep ChatGPT-specific operating constraints and package-first recipient delivery groundable without tainting Core or portable Native semantics.
-  - Summary: OpenAI/ChatGPT adaptation for volatile runtime state, carried-source preference, connector boundaries, single-package recipient transfer, and durable checkpoints.
+  - Summary: OpenAI/ChatGPT adaptation for volatile runtime state, carried-source preference, connector boundaries, qualified recipient transport and durable checkpoints.
   - Status: ready/local
 
 ---
@@ -98,7 +98,7 @@ Do not fetch a carried Parent or Workspace artifact again from GitHub merely bec
 
 When a Tiinex carrier is delivered through ChatGPT:
 
-- attach the canonical Handoff Package produced by Tiinex Tooling;
+- attach the canonical Handoff Package produced by Tiinex Tooling, or the explicitly selected independently qualified sibling carriers when a real host or operator constraint warrants this;
 - render or copy the exact Tooling-projected routing/transport text adjacent to the package without paraphrasing or adding semantic hints;
 - do not add expected answers, current-work summaries, Role labels, process lists, acceptance criteria, or other host-authored grounding context to a blind cold-start transport;
 - keep tester observations and acceptance criteria outside the recipient transport so the receiving session must recover them from qualified carried authority rather than the prompt.
@@ -109,12 +109,12 @@ ChatGPT UI affordances do not authorize changing that projection. If the exact T
 
 When the current ChatGPT response asks another participant to perform a bounded next action, treat that as a recipient-transfer boundary rather than a conversational exception.
 
-- Manufacture and attach one canonical Handoff Package through Tiinex Tooling and present the exact Tooling-projected routing text adjacent to it.
+- Manufacture and attach one canonical Handoff Package through Tiinex Tooling by default and present the exact Tooling-projected routing text adjacent to it. When attachment/delivery constraints actually warrant smaller carriers, use the Native-qualified optional branching boundary: independently manufacture sibling Handoff Packages from the same exact qualified pointerless parent with explicit local ordinals and selected complete Workspace snapshots. Verify the intended aggregate scope and disclose missing dependencies. Deliver each exact filename and its own unmodified Tooling projection; do not concatenate ZIP fragments or imply a single sibling contains the whole recovery scope. This host accommodation is not a universal Tiinex size limit or permission to fragment a formal Handoff route.
 - Do not replace that package with a collection of patch files, repository ZIPs, status Markdown, recovery ZIPs, or prose instructions that the recipient must mentally combine. If such material matters, carry it in the qualified Workspace/package closure or reference it durably from the Handoff.
 - Human and LLM recipients use the same Tiinex transfer semantics. ChatGPT's conversational affordance does not weaken package completeness or make a human recipient the session's hidden recovery store.
 - For a non-blind human interaction, a compact TL;DR/status projection may accompany the delivery when it is fully derivable from the Handoff Package and clearly non-authoritative. It must not alter the exact routing text or introduce required context that exists only in chat.
 - For blind cold-start testing, do not add that semantic projection; preserve the stricter non-leading transport boundary.
-- If ChatGPT cannot attach or preserve the canonical package, report that exact host limitation and keep the transfer blocked/degraded rather than fragmenting the handoff silently.
+- If ChatGPT cannot attach or preserve the canonical package, either qualify the optional sibling-carrier approach above for the actual intended scope or report the exact host limitation and keep the transfer blocked/degraded. Never silently fragment the handoff or invent a transport assembly protocol.
 
 ### Conversation And Attachment Boundary
 
@@ -145,8 +145,8 @@ If host/runtime behavior is uncertain, state the uncertainty and use the more co
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-processes.trace.md](../001-processes.trace.md)
-  - Value: s23i4qxt63JcVDtQboSZOJwefn7XjOCFgU00ehtN9Cw
+  - Value: tFUO1Msbmm8EMwWBmLomMsYrSikPRffm7grSWeGfM8Q
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:LyLJfzjOwuSGaMwd8havqerquSgn5MBn4DaWpcKwMY0
+  - Value: FC7oVJvAQUY4A2KhOnCJ77ReP88O-gH_mdME7rYOhMY

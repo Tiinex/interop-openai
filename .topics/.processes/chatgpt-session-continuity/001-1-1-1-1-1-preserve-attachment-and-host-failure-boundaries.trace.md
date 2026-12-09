@@ -106,8 +106,8 @@ Host uncertainty must remain explicit; it is not permission to substitute a diff
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-1-1-1-1-deliver-canonical-package-at-recipient-boundaries.trace.md](001-1-1-1-1-deliver-canonical-package-at-recipient-boundaries.trace.md)
-  - Value: _eSby_K5iJQ3cdnVLAk7y7xpyifO2V-rnYyPJNBr5nM
+  - Value: 076R8RG9sN0J736t4Q1Pt93ldf-wrS8WOejz_aB3rh0
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:6yzBtBFkdPxq0cGQ9rfDhKFihAjaoVaXw69HvKbvtkw
+  - Value:xfXO082lSbPg9coUeLiyaEX0BeZ_aIqrHehoe1pB3KA
