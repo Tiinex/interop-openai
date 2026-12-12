@@ -30,3 +30,18 @@ test('existing one-action behavior, explicit selection and download-retry bounda
  assert.match(s,/does not execute hidden work/);
  assert.match(s,/## Conversational Speaker And Addressee Routing/);
 });
+
+// Regression at the active Target, not a historical predecessor. This checks
+// the contract, not model compliance or the host's UI implementation.
+test('broad delegated continuation does not convert an internal batch into a user restriction',async()=>{
+ const s=await readFile(new URL('../.topics/.entries/where/chatgpt-web/001-1-1-1-1-1-chatgpt-web.trace.md', import.meta.url),'utf8');
+ assert.match(s,/a single broad Continue control/);
+ assert.match(s,/broad Continue label submits the existing broad goal/);
+ assert.match(s,/full remaining authorized scope/);
+ assert.match(s,/Narrow only for an explicit user preference, requested detail control, or a real consequential choice/);
+ assert.match(s,/Keep the concrete next step in the work plan, not in the continuation payload/);
+ assert.match(s,/same goal, topic, scope, depth and authorization boundary/);
+ assert.match(s,/reuse the previous broad continuation message unchanged where it still fits/);
+ assert.match(s,/a new frontier, chapter, review pass or carrier is not a new user preference/);
+ assert.match(s,/does not execute hidden work/);
+});

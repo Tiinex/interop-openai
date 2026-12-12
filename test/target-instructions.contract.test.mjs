@@ -52,3 +52,14 @@ test('ChatGPT conversation routing keeps inferred addressees separate from parti
   assert.match(target, /If a switch affects acceptance, authorization or irreversible action/);
   assert.match(target, /not a Holder Relationship, Role assignment, Handoff endpoint or delegation rule/);
 });
+
+
+test('current Target uses the same adaptation for discovered choices and does not end a turn merely at a checkpoint', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const text = await readFile(new URL('../.topics/.entries/where/chatgpt-web/001-1-1-1-1-1-chatgpt-web.trace.md', import.meta.url), 'utf8');
+  assert.match(text,/whether the Target was explicitly selected or discovered from the runtime catalog/);
+  assert.match(text,/A verified intermediate carrier is a recovery point, not itself a reason to return control/);
+  assert.match(text,/distinguish actual blockers or capacity evidence from an unmeasured planning judgment/);
+  assert.match(text,/do not infer a hard timer or hidden token budget/);
+  assert.match(text,/No claim of background work or guaranteed host retention/);
+});
