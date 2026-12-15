@@ -117,8 +117,8 @@ This is a qualified ChatGPT Web **operational escalation** refinement, not a uni
 ### Delivery state and bounded retries
 
 1. Maintain a small per-**delivery incident** tally: last operator-confirmed downloaded full carrier SHA-256, latest qualified undelivered carrier identity, exact transport Parent, intended Workspace snapshot SHA set, failure symptom, attempts and operator outcome. **Technical package readiness is not delivery success.** Use the last *confirmed downloaded* package as recovery base, not merely the newest manufactured ZIP.
-2. For a newly observed download failure, offer a one-action retry near the verified link if qualified host UI supports it. On user authorization, re-manufacture one full sibling at a time under the **same exact Parent** with the same complete Workspace archive SHA set, independently qualified ZIP/Package V1/roundtrip/bootstrap/orient. Never copy/rename a ZIP as the new sibling, invent free dimensions, mutate Source to fix a host link, or claim the old link was repaired. Count attempts as actually attempted sibling manufactures, separately from the failed initial delivery.
-3. Use a conservative **up to three qualified sibling rebuilds per delivery incident** as the existing provisional operating cap; do not silently exceed an explicit per-turn cap. A separately authorized exception must have an explicit new budget and evidence trail. An operator-confirmed **successful full download resets the retry budget for a subsequent separate incident**, not the cumulative history of host instability. A `ready` CLI receipt, failed link, branch, or ZIP copy does not reset it.
+2. Count the initial operator-reported failed publication as attempt one; do not count separate alias clicks or failed local manufacture as separate delivery attempts. Offer a one-action retry near the verified link if qualified host UI supports it. On user authorization, prefer one fresh full sibling under the **same exact Parent** (qualified root-to-child when applicable), or one fresh exact-byte re-exposure if the host offers it. Preserve the same complete Workspace archive SHA set and bootstrap composition. Never copy/rename a ZIP as a new sibling, invent dimensions, mutate Source or claim the old link was repaired.
+3. After **two consecutive failed delivery attempts** for the same intended checkpoint, the next standard retry is a qualified **Major-bump** with the latest failed qualified carrier as exact predecessor and explicit delivery-recovery reason. Preserve the complete Workspace archive SHA set, bootstrap composition, required closure and any formal route/Pointer authority; use the existing qualified monotonic Major allocator. Verify each new package/roundtrip/own-bootstrap orientation independently, expose primary and capture alternative with an adjacent retry action. At most one ordinary retry and one Major retry; stop and report `DELIVERY_BLOCKED` after a failed Major, unqualified/conflicting allocation or operator decline. No repeated Major ladder. A separately authorized exception requires explicit new budget and evidence. This supersedes the earlier sibling-only budget; observed Sigma confirmation after the Major 002 incident supports the refinement, not a causal diagnosis. An operator-confirmed **successful full download resets the retry budget for a subsequent separate incident**, not the cumulative history of host instability. A `ready` CLI receipt, failed link, branch, or ZIP copy does not reset it.
 4. When multiple consecutive host failures occur or the budget is close to exhaustion, **prioritize recovery/transfer before expanding substantive work**, even if local tools still work. Freeze source mutations if working-state survivability is uncertain; ensure a qualified full checkpoint exists and identify the latest actually downloaded backup. Do not wait for a complete terminal failure. Report a bounded `DELIVERY_BLOCKED` state if the permitted attempts are exhausted.
 
 ### Fork diagnosis, next session, and early handover
@@ -182,6 +182,8 @@ The recovery delta:
 
 ---
 
+---
+
 # Continuity Integrity
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
@@ -190,4 +192,4 @@ The recovery delta:
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value: HJQsxePojRDmIjZ73LV7cM7CMEJZydxXvAGyEbjmXs8
+  - Value: 8TaqtItMZ5mI2vLe0nG8r034nee2Y-imdnX55WjZmgk

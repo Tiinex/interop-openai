@@ -63,3 +63,13 @@ test('current Target uses the same adaptation for discovered choices and does no
   assert.match(text,/do not infer a hard timer or hidden token budget/);
   assert.match(text,/No claim of background work or guaranteed host retention/);
 });
+
+test('current Web Target declares exact capture transport setting and composes projected operations', async () => {
+  const text = await readFile(new URL('../.topics/.entries/where/chatgpt-web/001-1-1-1-1-1-chatgpt-web.trace.md', import.meta.url), 'utf8');
+  assert.match(text,/## Portable Operation Settings\n\n- Handoff Extra Extension: docx\n- Handoff Extra Extension Link Label: Capture Alternative Extension \(\.docx; ZIP bytes\)\n/);
+  assert.match(text,/targetMethod\.nextOperations/);
+  assert.match(text,/--target-method/);
+  assert.match(text,/transport\.extraOutput/);
+  assert.match(text,/No separate activation, state file or manual copy/);
+  assert.match(text,/preview, file-summary appearance or local manufacture receipt is not proof of capture or human delivery/);
+});

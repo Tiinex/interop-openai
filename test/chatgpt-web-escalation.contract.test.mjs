@@ -7,7 +7,10 @@ const processText = () => readFile(processRef, 'utf8');
 const targetText = () => readFile(targetRef, 'utf8');
 test('host delivery budget resets ONLY after operator-confirmed full client download', async() => {
  const s=await processText();
- assert.match(s,/up to three qualified sibling rebuilds per delivery incident/);
+ assert.match(s,/two consecutive failed delivery attempts/);
+ assert.match(s,/qualified \*\*Major-bump\*\*/);
+ assert.match(s,/At most one ordinary retry and one Major retry/);
+ assert.match(s,/stop and report `DELIVERY_BLOCKED` after a failed Major/);
  assert.match(s,/operator-confirmed \*\*successful full download resets the retry budget/);
  assert.match(s,/A `ready` CLI receipt, failed link, branch, or ZIP copy does not reset it/);
  assert.match(s,/same exact Parent/);
@@ -34,4 +37,15 @@ test('host-specific button parity and recovery controls do not redefine portable
  assert.match(s,/Follow the qualified Interop `Recover From Broken Sandbox Through Latest Checkpoint` transition/);
  assert.match(s,/not a host-controlled branch, guaranteed download or automatic transfer/);
  assert.match(s,/Keep canonical first Start-only transport clean/);
+});
+
+test('current Target agrees with bounded recovery process and preserves transport identity', async()=> {
+ const s=await targetText();
+ assert.match(s,/After two consecutive failed delivery attempts/);
+ assert.match(s,/not individual primary\/companion clicks or a local manufacture failure/);
+ assert.match(s,/latest failed qualified carrier as the actual predecessor/);
+ assert.match(s,/complete intended Workspace archive SHA-256 set, bootstrap composition and required closure/);
+ assert.match(s,/No automatic third rebuild or repeated Major ladder/);
+ assert.match(s,/Capture Alternative Extension/);
+ assert.match(s,/adjacent retry action/);
 });
